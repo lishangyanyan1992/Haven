@@ -115,6 +115,7 @@ import { dhsH1bDeferenceRuleCommentsClose2026Post } from "@/content/blog/posts/d
 import { dolPermOverhaulProposedRule2026Post } from "@/content/blog/posts/dol-perm-overhaul-proposed-rule-2026";
 import { december2026VisaBulletinRetrogressionWarningPost } from "@/content/blog/posts/december-2026-visa-bulletin-retrogression-warning";
 import { dolOigNationwideH1bPermAuditDecember2026Post } from "@/content/blog/posts/dol-oig-nationwide-h1b-perm-audit-december-2026";
+import { uscisPremiumProcessingTimeframeClearsOira2026Post } from "@/content/blog/posts/uscis-premium-processing-timeframe-clears-oira-2026";
 import { guides } from "@/content/guides";
 import type { Guide } from "@/content/guides/types";
 import type { BlogPost } from "@/content/blog/types";
@@ -269,5 +270,6 @@ export const blogPosts = [
   dolPermOverhaulProposedRule2026Post,
   december2026VisaBulletinRetrogressionWarningPost,
   dolOigNationwideH1bPermAuditDecember2026Post,
+  uscisPremiumProcessingTimeframeClearsOira2026Post,
   ...guideBlogPosts
 ];
