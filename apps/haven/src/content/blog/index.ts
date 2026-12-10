@@ -118,6 +118,7 @@ import { dolOigNationwideH1bPermAuditDecember2026Post } from "@/content/blog/pos
 import { uscisPremiumProcessingTimeframeClearsOira2026Post } from "@/content/blog/posts/uscis-premium-processing-timeframe-clears-oira-2026";
 import { uscisOnlineFilingI765C9Ead2026Post } from "@/content/blog/posts/uscis-online-filing-i765-c9-ead-2026";
 import { dolPrevailingWageFinalRuleClearsOira2026Post } from "@/content/blog/posts/dol-prevailing-wage-final-rule-clears-oira-2026";
+import { uscisChangeOfAddressPolicyAlertPa202619Post } from "@/content/blog/posts/uscis-change-of-address-policy-alert-pa-2026-19";
 import { guides } from "@/content/guides";
 import type { Guide } from "@/content/guides/types";
 import type { BlogPost } from "@/content/blog/types";
@@ -275,5 +276,6 @@ export const blogPosts = [
   uscisPremiumProcessingTimeframeClearsOira2026Post,
   uscisOnlineFilingI765C9Ead2026Post,
   dolPrevailingWageFinalRuleClearsOira2026Post,
+  uscisChangeOfAddressPolicyAlertPa202619Post,
   ...guideBlogPosts
 ];
