@@ -122,6 +122,7 @@ import { uscisChangeOfAddressPolicyAlertPa202619Post } from "@/content/blog/post
 import { dolPublishesH1bPermPrevailingWageFinalRule2026Post } from "@/content/blog/posts/dol-publishes-h1b-perm-prevailing-wage-final-rule-2026";
 import { dhsProposesEb1PremiumProcessing30Days2026Post } from "@/content/blog/posts/dhs-proposes-eb1-premium-processing-30-days-2026";
 import { uscisUnlawfulPresenceAdvanceParolePolicyUpdate2026Post } from "@/content/blog/posts/uscis-unlawful-presence-advance-parole-policy-update-2026";
+import { january2027VisaBulletinEbDatesAdvancePost } from "@/content/blog/posts/january-2027-visa-bulletin-eb-dates-advance";
 import { guides } from "@/content/guides";
 import type { Guide } from "@/content/guides/types";
 import type { BlogPost } from "@/content/blog/types";
@@ -283,5 +284,6 @@ export const blogPosts = [
   dolPublishesH1bPermPrevailingWageFinalRule2026Post,
   dhsProposesEb1PremiumProcessing30Days2026Post,
   uscisUnlawfulPresenceAdvanceParolePolicyUpdate2026Post,
+  january2027VisaBulletinEbDatesAdvancePost,
   ...guideBlogPosts
 ];
